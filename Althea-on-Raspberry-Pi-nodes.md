@@ -4,3 +4,4 @@
 
 ## Parts list 
 * raspberry pi
+* Adafruit's [Standard LCD 16x2 + extras - white on blue](https://www.adafruit.com/product/181) kit
